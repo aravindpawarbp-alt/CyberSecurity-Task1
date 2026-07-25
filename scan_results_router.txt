@@ -1,0 +1,9 @@
+# Nmap 7.99 scan initiated Sat Jul 25 12:18:31 2026 as: nmap -sS -oN scan_results_router.txt 10.118.91.200
+Nmap scan report for 10.118.91.200
+Host is up (0.058s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+53/tcp open  domain
+MAC Address: 12:CC:EB:C2:A3:95 (Unknown)
+
+# Nmap done at Sat Jul 25 12:18:33 2026 -- 1 IP address (1 host up) scanned in 2.24 seconds
